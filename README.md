@@ -130,7 +130,6 @@ http://localhost:8000 → deve retornar:
   "status": "online"
 }
 
----
 
 
 ###  Fazer login e obter token
@@ -152,43 +151,7 @@ curl -X POST http://localhost:8000/api/v1/auth/login \
 | `paciente`    | Próprios   | Próprios     | Próprios     | ❌           | ❌         |
 ---
 
-##  Referência rápida de endpoints
 
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| POST | `/api/v1/auth/login` | Login — retorna JWT |
-| POST | `/api/v1/auth/refresh` | Renovar token |
-| GET  | `/api/v1/auth/me` | Usuário logado |
-| POST | `/api/v1/pacientes` | Cadastrar paciente |
-| GET  | `/api/v1/pacientes` | Listar com filtros e paginação |
-| GET  | `/api/v1/pacientes/{id}` | Buscar por ID |
-| PUT  | `/api/v1/pacientes/{id}` | Atualizar |
-| DELETE | `/api/v1/pacientes/{id}` | Inativar (LGPD) |
-| GET  | `/api/v1/pacientes/{id}/historico` | Histórico clínico completo |
-| GET  | `/api/v1/pacientes/{id}/prontuarios` | Prontuários do paciente |
-| POST | `/api/v1/consultas` | Agendar consulta |
-| GET  | `/api/v1/consultas` | Listar |
-| PATCH | `/api/v1/consultas/{id}/status` | Atualizar status |
-| DELETE | `/api/v1/consultas/{id}` | Cancelar |
-| POST | `/api/v1/consultas/{id}/teleconsulta` | Iniciar teleconsulta |
-| GET  | `/api/v1/agenda/{profissional_id}` | Agenda do profissional |
-| POST | `/api/v1/prontuarios` | Criar prontuário |
-| GET  | `/api/v1/prontuarios/{id}` | Buscar |
-| PUT  | `/api/v1/prontuarios/{id}` | Atualizar |
-| POST | `/api/v1/prescricoes` | Emitir prescrição digital |
-| GET  | `/api/v1/prescricoes/{id}` | Buscar |
-| GET  | `/api/v1/prescricoes/verificar/{hash}` | Validar (público) |
-| POST | `/api/v1/exames` | Solicitar exame |
-| GET  | `/api/v1/exames` | Listar |
-| PUT  | `/api/v1/exames/{id}/resultado` | Registrar resultado |
-| POST | `/api/v1/internacoes` | Registrar internação |
-| GET  | `/api/v1/internacoes` | Listar |
-| PATCH | `/api/v1/internacoes/{id}/alta` | Dar alta |
-| GET  | `/api/v1/leitos` | Mapa de leitos |
-| GET  | `/api/v1/suprimentos` | Listar estoque |
-| PATCH | `/api/v1/suprimentos/{id}/estoque` | Entrada/saída |
-| GET  | `/api/v1/auditoria/logs` | Logs (admin) |
-| GET  | `/api/v1/relatorios/financeiro` | Relatório financeiro (admin) |
 
 ---
 
