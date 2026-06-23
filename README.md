@@ -135,7 +135,7 @@ http://localhost:8000 → deve retornar:
 ###  Fazer login e obter token
 
 ```bash
-curl -X POST http://localhost:8000/api/v1/auth/login \
+curl -X POST http://localhost:8000/vidaplus/auth/login \
   -H "Content-Type: application/json" \
   -d '{"email":"admin@vidaplus.com","senha":"Admin@123"}'
 ```
@@ -171,7 +171,7 @@ Instale pela aba de extensões (`Ctrl+Shift+X`):
 ##  Problemas que podem rolar
 
 **`ModuleNotFoundError`**
-→ O ambiente virtual não está ativo. Rode `source venv/bin/activate` (Mac/Linux) ou `venv\Scripts\activate` (Windows)
+→ O ambiente virtual não está ativo. Rode  `venv\Scripts\activate` 
 
 **`Port 8000 already in use`**
 → Mude `PORT=8001` no `.env` ou rode `uvicorn app.main:app --port 8001`
@@ -181,4 +181,4 @@ Instale pela aba de extensões (`Ctrl+Shift+X`):
 
 
 **Token expirado (401)**
-→ Faça login novamente em `POST /api/v1/auth/login`
+→ Faça login novamente em `POST /vidaplus/auth/login`
